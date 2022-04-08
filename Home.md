@@ -8,16 +8,19 @@ This is an add-on for [Anki](https://apps.ankiweb.net/), which provides an inspe
 Anki 2.1.20 or higher
 
 ### Usage
-This add-on adds an item named `Inspect` to the right-click context menu in an Anki's webview (an instance of `AnkiWebView` class). When clicking on the item, the **Inspector** panel will be shown.
+This add-on adds an item named `Inspect` to the right-click context menu in an Anki's webview (an instance of `AnkiWebView` class). Clicking on `Inspect` will launch the inspector (if it has not already been launched) and display the `Elements` tab of the inspector with the DOM tree expanded to show the right-clicked element. Note that the DOM tree may only be expanded to an ancestor element of the element when the inspector is launched. If you click on `Inspect` while the inspector is already open, the DOM tree should expand more precisely.
+
 - main window
     - The inspector can be docked inside the Anki main window or floated as a top-level window. It moves when the title bar is dragged. It is docked or undocked when the title bar is double-clicked.
 - sub window
     - You can resize the inspector by dragging the border between the inspector and the webiew.
+
 ### Changelog(AnkiWeb version)
 #### 2022-04-09
 - Added support for Anki 2.1.50+ (Qt6 build)
 - Dropped support for Anki 2.1.19 and below
-- The inspector is now shown within a sub-window, such as editor, previewer or stats.
+- The inspector is now shown within a sub-window, such as editor, previewer or stats
+- Clicking on `Inspect` now shows the inspector with the DOM tree expanded to show the right-clicked element
 #### 2019-05-03
 - Renamed this add-on from "Web Developer Tools pane for Anki 2.1" to "AnkiWebView Inspector"
 - Renamed the context menu item 
