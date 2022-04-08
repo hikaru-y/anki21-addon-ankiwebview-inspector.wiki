@@ -8,7 +8,7 @@ This is an add-on for [Anki](https://apps.ankiweb.net/), which provides an inspe
 Anki 2.1.20 or higher
 
 ### Usage
-This add-on adds an item named `Inspect` to the right-click context menu in an Anki's webview (an instance of `AnkiWebView` class). When clicking on the item, an **Inspector** panel will be shown.
+This add-on adds an item named `Inspect` to the right-click context menu in an Anki's webview (an instance of `AnkiWebView` class). When clicking on the item, the **Inspector** panel will be shown.
 - main window
     - The inspector can be docked inside the Anki main window or floated as a top-level window. It moves when the title bar is dragged. It is docked or undocked when the title bar is double-clicked.
 - sub window
