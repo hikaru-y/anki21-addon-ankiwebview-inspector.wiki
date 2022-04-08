@@ -1,27 +1,31 @@
 # AnkiWebView Inspector
 This is an add-on for [Anki](https://apps.ankiweb.net/), which provides an inspector panel using [Qt WebEngine Developer Tools](https://doc.qt.io/qt-6/qtwebengine-debugging.html#qt-webengine-developer-tools). It is similar to *Google chrome developer tools*. It makes it easy to inspect and debug Anki's webviews.
 
+### Note
+**Without** this add-on, you can debug the webviews using an external *Chromium* based browser, such as *Google Chrome*. For more information, see [Writing Anki Add-ons](https://addon-docs.ankiweb.net/porting2.0.html#webview-changes).
+
 ### Requirements
 Anki 2.1.20 or higher
 
 ### Usage
-This add-on adds an item named <kbd>Inspect</kbd> to the right-click context menu on an Anki's webview (an instance of `AnkiWebView` class). When clicking the item, an **Inspector** panel will be shown. The panel can be docked inside the Anki main window or floated as a top-level window. It moves when the title bar is dragged. It is docked or undocked when the title bar is double-clicked.
+This add-on adds an item named `Inspect` to the right-click context menu in an Anki's webview (an instance of `AnkiWebView` class). When clicking on the item, an **Inspector** panel will be shown. The panel can be docked inside the Anki main window or floated as a top-level window. It moves when the title bar is dragged. It is docked or undocked when the title bar is double-clicked.
 
-### Screenshots
-![context menu](/screenshots/screenshot_01.png)
-- - -
-![panel](/screenshots/screenshot_02.png)
-
-### Note
-**Without** this add-on, you can debug the webviews using an external *Chromium* based browser, such as *Google Chrome*. For more information, see [Writing Anki Add-ons](https://addon-docs.ankiweb.net/porting2.0.html#webview-changes).
-
-# Changelog(AnkiWeb version)
-### 2022-04-09
+### Changelog(AnkiWeb version)
+#### 2022-04-09
 - Added support for Anki 2.1.50+ (Qt6 build)
 - Dropped support for Anki 2.1.19 and below
-### 2019-05-03
+#### 2019-05-03
 - Renamed this add-on from "Web Developer Tools pane for Anki 2.1" to "AnkiWebView Inspector"
 - Renamed the context menu item 
 - Refactored code
-### 2019-03-19
+#### 2019-03-19
 - Initial Release
+
+### Screenshots
+![ankiwebview-inspector-contextmenu](https://user-images.githubusercontent.com/47855854/162489695-c82ae644-3217-4c68-89d5-e125537ec210.png)
+
+![ankiwebview-inspector-reviewer](https://user-images.githubusercontent.com/47855854/162490661-9b1a3e27-b7d7-4762-8507-59b19e4c5432.png)
+
+![ankiwebview-inspector-editor](https://user-images.githubusercontent.com/47855854/162490109-09d564be-d6c1-41d1-8140-2ac66d9ae4d5.png)
+
+![ankiwebview-inspector-clayout](https://user-images.githubusercontent.com/47855854/162490610-7369b743-7f80-4a48-b76b-82d494932256.png)
