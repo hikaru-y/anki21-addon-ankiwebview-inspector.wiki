@@ -13,7 +13,7 @@ This add-on adds an item named `Inspect` to the right-click context menu in an A
 - main window
     - The inspector can be docked inside the Anki main window or floated as a top-level window. It moves when the title bar is dragged. It is docked or undocked when the title bar is double-clicked.
 - sub window
-    - You can resize the inspector by dragging the border between the inspector and the webiew.
+    - You can resize the inspector by dragging the border between the inspector and the webview.
 
 ### Changelog(AnkiWeb version)
 #### 2022-04-09
