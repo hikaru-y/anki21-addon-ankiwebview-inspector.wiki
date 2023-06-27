@@ -15,7 +15,7 @@ This add-on adds an item named `Inspect` to the right-click context menu in an A
 - sub window
     - You can resize the inspector by dragging the border between the inspector and the webview.
 
-### Changelog(AnkiWeb version)
+### Changelog(AnkiWeb versions)
 #### 2023-06-28
 - Support add-on config help webview (thanks to [Abdo](https://github.com/abdnh))
 #### 2022-04-09
