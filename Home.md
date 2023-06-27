@@ -2,7 +2,7 @@
 This is an add-on for [Anki](https://apps.ankiweb.net/), which provides an inspector panel using [Qt WebEngine Developer Tools](https://doc.qt.io/qt-6/qtwebengine-debugging.html#qt-webengine-developer-tools). It is similar to *Google chrome developer tools*. It makes it easy to inspect and debug Anki's webviews.
 
 ### Note
-Even without this add-on, you can debug Anki's webviews using an external *Chromium* based browser, such as *Google Chrome*. For more information, see [Writing Anki Add-ons](https://addon-docs.ankiweb.net/porting2.0.html#webview-changes) doc.
+Even without this add-on, you can debug Anki's webviews using an external *Chromium* based browser, such as *Google Chrome*. For more information, see [Writing Anki Add-ons > Debugging > Webviews](https://addon-docs.ankiweb.net/debugging.html#webviews).
 
 ### Requirements
 Anki 2.1.20 or higher
@@ -16,6 +16,8 @@ This add-on adds an item named `Inspect` to the right-click context menu in an A
     - You can resize the inspector by dragging the border between the inspector and the webview.
 
 ### Changelog(AnkiWeb version)
+#### 2023-06-28
+- Support add-on config help webview (thanks to [Abdo](https://github.com/abdnh))
 #### 2022-04-09
 - Added support for Anki 2.1.50+ (Qt6 build)
 - Dropped support for Anki 2.1.19 and below
